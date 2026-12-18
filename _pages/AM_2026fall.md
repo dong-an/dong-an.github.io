@@ -10,7 +10,8 @@ redirect_from:
 
 课程通知
 ======
-* **11/12: 期中考试成绩已出，可在教学网查询。查卷时间：11月13日(周五)8:00-11:30，11月17日(周二)10:15-11:30,12:00-18:00（如希望查卷但上述时间均无法前来的，可邮件与我另约时间，11月19日周四后不再接受期中查卷申请）。地点：镜春园78号院78406-2**
+* 12/18: 期末考试相关信息已更新，请大家查看下面“考试”一栏
+* 11/12: 期中考试成绩已出，可在教学网查询。查卷时间：11月13日(周五)8:00-11:30，11月17日(周二)10:15-11:30,12:00-18:00（如希望查卷但上述时间均无法前来的，可邮件与我另约时间，11月19日周四后不再接受期中查卷申请）。地点：镜春园78号院78406-2
 * 期中考试地点：理教207
 * 期中考试范围变更为前三章
 * 期中考试时间变更为第10周周四（11/12）随堂
@@ -47,9 +48,9 @@ redirect_from:
 * 考察范围：课本前三章
 
 期末考试：
-* 考试时间：考试周第一周周四（12/31）上午
-* 考试地点：待定
-* 考察范围：待定
+* 考试时间：考试周第一周周四（12/31）上午 8:30-10:30
+* 考试地点：二教203
+* 考察范围：课本后三章
 
 作业
 ======
@@ -68,5 +69,5 @@ redirect_from:
 * 第三章：[3.1](http://dong-an.github.io/files/AM_Section_3_1_2026.pdf), [3.2](http://dong-an.github.io/files/AM_Section_3_2_2026.pdf), [3.3](http://dong-an.github.io/files/AM_Section_3_3_2026.pdf), [3.4](http://dong-an.github.io/files/AM_Section_3_4_2026.pdf), [3.5](http://dong-an.github.io/files/AM_Section_3_5_2026.pdf), [3.6](http://dong-an.github.io/files/AM_Section_3_6_2026.pdf), [3.7](http://dong-an.github.io/files/AM_Section_3_7_2026.pdf)
 * 第四章：[4.1-4.2](http://dong-an.github.io/files/AM_Section_4_1_2_2026.pdf), [4.3](http://dong-an.github.io/files/AM_Section_4_3_2026.pdf), [4.4](http://dong-an.github.io/files/AM_Section_4_4_2026.pdf), [4.5](http://dong-an.github.io/files/AM_Section_4_5_2026.pdf), [4.6](http://dong-an.github.io/files/AM_Section_4_6_2026.pdf), [4.7](http://dong-an.github.io/files/AM_Section_4_7_2026.pdf)
 * 第五章：[5.1](http://dong-an.github.io/files/AM_Section_5_1_2026.pdf), [5.2](http://dong-an.github.io/files/AM_Section_5_2_2026.pdf), [5.3](http://dong-an.github.io/files/AM_Section_5_3_2026.pdf), [5.4](http://dong-an.github.io/files/AM_Section_5_4_2026.pdf), [5.5](http://dong-an.github.io/files/AM_Section_5_5_2026.pdf), [5.6](http://dong-an.github.io/files/AM_Section_5_6_2026.pdf), [5.7](http://dong-an.github.io/files/AM_Section_5_7_2026.pdf)
-* 第六章：[6.1-6.2](http://dong-an.github.io/files/AM_Section_6_1_2_2026.pdf), 6.3, 6.4
+* 第六章：[6.1-6.2](http://dong-an.github.io/files/AM_Section_6_1_2_2026.pdf), [6.3](http://dong-an.github.io/files/AM_Section_6_3_2026.pdf), 6.4
 
