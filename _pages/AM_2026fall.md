@@ -1,4 +1,4 @@
-<img width="432" height="49" alt="image" src="https://github.com/user-attachments/assets/95bd6672-0a25-4562-8202-049b3c1ed493" /><img width="432" height="68" alt="image" src="https://github.com/user-attachments/assets/1feaf4ba-0b73-4e53-b570-bbc4ea25ce1c" />---
+---
 permalink: /AM2026Fall/
 title: "高等数学C（一）"
 excerpt: "高等数学C（一）课程主页"
